@@ -79,7 +79,10 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-sys.stdout.reconfigure(encoding="utf-8")
+try:
+    sys.stdout.reconfigure(encoding="utf-8")
+except (AttributeError, ValueError):
+    pass  # stdout 非 TextIOWrapper（如某些 CI 包装器）时忽略
 
 ROOT = Path(__file__).resolve().parent
 QFRAME_DB = ROOT / "qframe.jsonl"

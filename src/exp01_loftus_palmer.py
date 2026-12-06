@@ -69,7 +69,11 @@ ROOT = Path(__file__).resolve().parent.parent
 #   简化版 ~/.workbuddy/triune/qframe.py（128 行，预设词表完全不同，
 #             且把 openness 计为 +4 —— 与权威版的 closed=+4 语义相反）
 # 二者并存违反本机「单源真相」铁律。此处**锁定权威版**并显式记录该差异。
-QFL_PATH = Path("D:/小说工坊/2026-10-12-11-10-05/triune_v2/qframe.py")
+# 解析顺序：**仓库内同目录副本优先**（可移植、CI 可跑）；
+# 缺失时回退到本机权威版绝对路径（仅本机环境）。
+_LOCAL_QFL = Path(__file__).resolve().parent / "qframe.py"
+_MACHINE_QFL = Path("D:/小说工坊/2026-10-12-11-10-05/triune_v2/qframe.py")
+QFL_PATH = _LOCAL_QFL if _LOCAL_QFL.exists() else _MACHINE_QFL
 
 
 def _load_qfl(path: Path):
