@@ -27,6 +27,7 @@ jobs:
           set -e
           python src/qframe.py --selftest
           python src/exp01_loftus_palmer.py
+          python tests/test_contract.py
       - name: Upload results
         if: always()
         uses: actions/upload-artifact@v4
