@@ -9,6 +9,11 @@
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](src/)
 [![Evidence: mixed](https://img.shields.io/badge/evidence-mixed%2F%E8%B4%9F%E6%9D%90%E4%B8%8D%E9%87%8D-orange.svg)](docs/RESULTS.md)
 
+
+[![CI](https://github.com/mob19898848881-prog/02-qfl-problem-frame-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/mob19898848881-prog/02-qfl-problem-frame-audit/actions/workflows/ci.yml)
+
+**仓库**：<https://github.com/mob19898848881-prog/02-qfl-problem-frame-audit>
+**项目**：QFL 问题框架审计 · 本项目为 L3 可验证研究层的一部分，全部结论可被第三方独立复现。
 ---
 
 ## 1. 问题
